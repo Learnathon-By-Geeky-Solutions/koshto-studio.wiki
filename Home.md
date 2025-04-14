@@ -24,6 +24,8 @@
 | Page | Description |
 |------|-------------|
 | 📜 [Game Design Document](Game-Design-Document) | Full vision doc: mechanics, narrative, features |
+| 📌 [Project Management](https://github.com/orgs/Learnathon-By-Geeky-Solutions/projects/42) | Done, In progress and TODO list for this project |
+| 📌 [Documentation and faced issues](https://docs.google.com/spreadsheets/d/1HfC4I4lZOLnwaDKq280pMgBI-3kx7fSDRoJx61ivo34/edit?gid=0#gid=0) | Project Initial step by step plan, per developer logs, faced issues and ways to solve them |
 | 🎮 [Player Mechanics](Player-Mechanics) | All about movement, weapons, combat, and health |
 | 🧠 [Enemy Behavior](Enemy-Behavior) | Enemy types, AI behavior, and interaction rules |
 | 🏗 [Architecture Overview](Architecture-Overview) | Folder structure, code principles (SRP, SOLID), input systems |
