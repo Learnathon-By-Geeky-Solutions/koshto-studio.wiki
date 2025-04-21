@@ -47,19 +47,6 @@
 
 ---
 
-## 🧰 Technologies Used
-
-| Tech            | Description                    |
-|-----------------|--------------------------------|
-| Unity           | Game engine                    |
-| C#              | Primary scripting language     |
-| Input System    | Modern Unity input handling    |
-| URP             | Lightweight rendering pipeline |
-| Git & GitHub    | Version control and CI/CD      |
-| SonarCloud      | Static code quality analysis   |
-
----
-
 <h2>📌 Contribution Guidelines</h2>
 
 <h3>✅ Commit Message Format</h3>
