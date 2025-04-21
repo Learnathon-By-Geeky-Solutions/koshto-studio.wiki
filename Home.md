@@ -74,20 +74,6 @@
 
 <hr>
 
-<h2>🧪 Current Progress</h2>
-<table>
-  <tr><th>Feature</th><th>Status</th></tr>
-  <tr><td>Core Movement</td><td>✅ Done</td></tr>
-  <tr><td>Weapon Pickup System</td><td>✅ Done</td></tr>
-  <tr><td>Melee Weapons</td><td>✅ Done</td></tr>
-  <tr><td>Ranged Weapons</td><td>✅ Done</td></tr>
-  <tr><td>Enemy Damage System</td><td>✅ Done</td></tr>
-  <tr><td>Player Health System</td><td>✅ Done</td></tr>
-  <tr><td>UI Health Bar</td><td>✅ Done</td></tr>
-  <tr><td>Liberation System</td><td>🔄 WIP</td></tr>
-  <tr><td>Boss Fight</td><td>🔲 Not Started</td></tr>
-</table>
-
 <hr>
 
 <h2>👨‍💻 Contributors</h2>
