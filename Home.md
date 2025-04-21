@@ -7,7 +7,7 @@
 
 [![Unity](https://img.shields.io/badge/Engine-Unity-000000?style=for-the-badge&logo=unity&logoColor=white)](https://unity.com)
 [![License: MIT](https://img.shields.io/badge/License-MIT-00A859?style=for-the-badge&logo=open-source-initiative&logoColor=white)](../blob/main/LICENSE)
-[![Explore the Code](https://img.shields.io/badge/Explore-Source_Code-5865F2?style=for-the-badge&logo=github)](https://github.com/your-org-name/koshto-studio)
+[![Explore the Code](https://img.shields.io/badge/Explore-Source_Code-5865F2?style=for-the-badge&logo=github)](https://github.com/Learnathon-By-Geeky-Solutions/koshto-studio)
 
 </div>
 
@@ -15,7 +15,7 @@
 
 ## 📖 Overview
 
-**Project D** is a 2D pixel-art platformer where you play as a rogue ex-employee in a corporate dystopia. Fight or free your brainwashed coworkers floor by floor to confront the corrupt CEO at the top. Every choice affects gameplay, unlockables, and endings.
+**Project D** is a 2D pixel-art platformer where you play as a rogue ex-employee in a corporate dystopia. Fight or free your brainwashed coworkers, floor by floor, to confront the corrupt CEO at the top. Every choice affects gameplay, unlockables, and endings.
 
 ---
 
@@ -24,11 +24,10 @@
 | Page | Description |
 |------|-------------|
 | 📜 [Game Design Document](Game-Design-Document) | Full vision doc: mechanics, narrative, features |
+| 🏗 [Architecture Overview](Architecture-Overview) | Folder structure, code principles (SRP, SOLID), input systems |
 | 📌 [Project Management](https://github.com/orgs/Learnathon-By-Geeky-Solutions/projects/42) | Done, In progress and TODO list for this project |
 | 📌 [Documentation and faced issues](https://docs.google.com/spreadsheets/d/1HfC4I4lZOLnwaDKq280pMgBI-3kx7fSDRoJx61ivo34/edit?gid=0#gid=0) | Project Initial step by step plan, per developer logs, faced issues and ways to solve them |
-| 🎮 [Player Mechanics](Player-Mechanics) | All about movement, weapons, combat, and health |
 | 🧠 [Enemy Behavior](Enemy-Behavior) | Enemy types, AI behavior, and interaction rules |
-| 🏗 [Architecture Overview](Architecture-Overview) | Folder structure, code principles (SRP, SOLID), input systems |
 | 🧪 [Testing & QA](Testing-and-Debugging) | Playtest notes, bugs, testing workflow |
 | 🚀 [Development Setup](Development-Setup) | How to run/build/edit the project in Unity |
 | 📦 [Assets & Tools](Assets-and-Tools) | Art, sound, plugins, fonts, and guidelines |
@@ -38,7 +37,7 @@
 ## 🧠 Core Features
 
 ✅ Deneuralizer Gun to save brainwashed NPCs
-✅ Dual wield Short-range and long-range from a vast variety of weapons
+✅ Dual-wield Short-range and long-range from a vast variety of weapons
 ✅ Multiple floors with progressive difficulty  
 ✅ NPC liberation system: unlock shops and upgrades  
 ✅ Branching narrative
