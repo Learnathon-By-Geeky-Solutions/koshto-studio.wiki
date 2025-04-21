@@ -9,7 +9,7 @@ Welcome to the **Game Design Document (GDD)** for **Project D**
 | Feature       | Description |
 |--------------|-------------|
 | **Genre**     | 2D Action Platformer |
-| **Engine**    | Unity (URP Pipeline) |
+| **Engine**    | Unity (Version: 2022.3.55f1) |
 | **Perspective** | Side-scroller |
 | **Target Platform** | Windows (mobile/console TBD) |
 | **Input System** | Unity New Input System |
